@@ -1,92 +1,82 @@
-<div data-importer="image" align="center">
-  <img data-importer="image" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+<div align="center">
+  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Person coding" />
+
+  <h1>Dev Patel 👋</h1>
+
+  <p>B.Tech CSE '29 · Nirma University, India</p>
+  <p><b>AI Systems · ML Infrastructure · Open Source</b></p>
+
+  <p>
+    <a href="https://github.com/devnp2007">GitHub</a> ·
+    <a href="mailto:devnp2007@gmail.com">Email</a> ·
+    <a href="https://www.linkedin.com/in/dev-patel-bb0a19206/">LinkedIn</a> ·
+    <a href="https://leetcode.com/u/devnp2007/">LeetCode</a>
+  </p>
 </div>
 
-###
+---
 
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/devnp2007/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://x.com/devnp2007" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  </a>
-</div>
+### 👨‍💻 About
 
-###
+I'm a Computer Science undergraduate focused on understanding and improving the systems behind modern AI. My core interests center on LLM inference and serving systems (including vLLM and SGLang), GPU computing and performance optimization (CUDA, Triton), ML frameworks, compilers, and runtimes (PyTorch), and distributed training and AI infrastructure. On the side, I'm also curious about agentic AI, backend engineering, and cloud infrastructure. I'm actively building fundamentals in these areas through coursework, profiling, and open-source contributions.
 
-<div data-importer="profile-views" align="center">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=devnp2007.devnp2007&"  />
-</div>
+---
 
-###
+### 🔧 Open Source
 
-<h1 data-importer="text" align="center">Hey there 👋</h1>
+My primary open-source focus has been on **Kornia (`kornia-rs`)** and **Apache Airflow**. Individual PR links are included where verified; live filtered links show current status for every pull request.
 
-###
+#### [kornia/kornia-rs](https://github.com/kornia/kornia-rs) — Rust · Image Processing & Systems
+<sub>[All PRs by @devnp2007](https://github.com/kornia/kornia-rs/pulls?q=is%3Apr+author%3Adevnp2007)</sub>
 
-<h3 data-importer="text" align="left">👩‍💻  About Me</h3>
+- **AArch64 SIMD performance:** Added an `aarch64` NEON path for `pyrdown_u8` via `wide` (`perf(imgproc)`).
+- **`no_std` & feature gating:** Worked on `no_std` support with optional `std` and `rand` features in `kornia-algebra` (`feat(algebra)`).
+- **Allocation-free SIFT API:** Worked on `detect_and_compute_into` for bounded-memory, preallocated keypoint extraction (for issue [#1588](https://github.com/kornia/kornia-rs/issues/1588)).
+- **Correctness & parity testing:** Added `libm` vs `std` Lie group `exp`/`log` parity tests and filed the follow-up feature issue to exercise the `libm` math path on round-trips.
+- **API compatibility CI:** Contributed `cargo-semver-checks` CI checks to report public API breaks, flag removed publishable crates, add `workflow_dispatch` base-ref handling with crate-input guards, and follow up on `#1529`.
+- **Bug triage:** Reproduced and tested `kornia-apriltag` across `DecodeTagsConfig::all()`, individual tag families, debug/release builds, and parameter sweeps on `aarch64-unknown-linux-gnu` ([#1743](https://github.com/kornia/kornia-rs/issues/1743)).
 
-###
+#### [apache/airflow](https://github.com/apache/airflow) — Python · TypeScript · Workflow Orchestration
+<sub>[All PRs by @devnp2007](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3Adevnp2007)</sub>
 
-<p data-importer="text" align="left">I'm from India<br><br>- 🔭 I’m working as student of life.<br>- 📚 I'm currently learning ML systems and Agentic AI.<br>- ⚡ In my free time I enjoy Geopolitics.</p>
+- **Deadline callback recovery (`Open`):** [PR #79418](https://github.com/apache/airflow/pull/79418) — Recover deadline callbacks whose single-use token was exchanged but that never started (for [#76735](https://github.com/apache/airflow/issues/76735)).
+- **Asset Deadlines (`Open`):** [PR #77023](https://github.com/apache/airflow/pull/77023) — Add Asset Deadlines support across `task-sdk`, scheduler, and REST API (for [#76997](https://github.com/apache/airflow/issues/76997)). Follow-up UI tab for producer contracts and consumer deadlines: [PR #77047](https://github.com/apache/airflow/pull/77047).
+- **Remote logging & reliability:** Worked on skipping duplicate S3 log appends when the remote log already ends with the payload, reading kept local task logs for finished tasks after failed remote uploads, and logging a warning when trigger `cleanup()` raises an exception (issue [#77049](https://github.com/apache/airflow/issues/77049)).
+- **Observability:** Renewed OpenTelemetry `context_carrier` on task retry.
+- **Task state handling:** Worked on avoiding clearing downstream tasks when marking a task or task group failed, alongside root-cause analysis on [#78689](https://github.com/apache/airflow/issues/78689).
 
-###
+---
 
-<h3 data-importer="text" align="left">🛠 Language and tools</h3>
+### 📂 Selected Repositories
 
-###
+- **[My_Leetcode_Solutions](https://github.com/devnp2007/My_Leetcode_Solutions)** — C++ solutions to LeetCode problems.
+- **[deep-ml](https://github.com/devnp2007/deep-ml)** — Machine learning and deep learning problem implementations.
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" height="40" alt="go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="40" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="40" alt="apache logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="opencv logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="40" alt="pytorch logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-</div>
+---
 
-###
+### ⚙️ Stack
 
-<h3 data-importer="text" align="left">🔥   My Stats :</h3>
+<sub>Technologies used in active contributions or current learning.</sub>
 
-###
+**Languages**  
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9) ![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=c9d1d9) ![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=c9d1d9)
 
-<div data-importer="stats" align="center">
-  <img src="https://streak-stats.demolab.com?user=devnp2007&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
+**AI Systems**  
+![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=c9d1d9) ![CUDA](https://img.shields.io/badge/CUDA-161b22?style=flat-square&logo=nvidia&logoColor=c9d1d9) ![Triton](https://img.shields.io/badge/Triton-161b22?style=flat-square) ![vLLM](https://img.shields.io/badge/vLLM-161b22?style=flat-square)
 
-###
+**Infrastructure**  
+![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=c9d1d9) ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9) ![AWS](https://img.shields.io/badge/AWS-161b22?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=c9d1d9)
+
+---
+
+### 📚 Learning
+
+- **Andrew Ng's Machine Learning Specialization** — Completed
+- **Andrew Ng's Deep Learning Specialization** — Nearing completion
+- **AWS Cloud Practitioner Essentials** — Currently Ongoing
+
+---
+
+### 📫 Contact
+
+[GitHub](https://github.com/devnp2007) · [devnp2007@gmail.com](mailto:devnp2007@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dev-patel-bb0a19206/) · [LeetCode](https://leetcode.com/u/devnp2007/)
