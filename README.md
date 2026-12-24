@@ -28,7 +28,7 @@ I'm a Computer Science undergraduate focused on understanding and improving the 
 <sub>[All PRs by @devnp2007](https://github.com/kornia/kornia-rs/pulls?q=is%3Apr+author%3Adevnp2007)</sub>
 
 - **`no_std` support:** Added `no_std` compatibility with optional `std` and `rand` features in `kornia-algebra` ([PR #1740](https://github.com/kornia/kornia-rs/pull/1740)).
-- **Numerical parity testing:** Added `libm` vs `std` Lie group (`SO2`/`SO3`/`SE3`) `exp`/`log` parity tests ([PR #1759](https://github.com/kornia/kornia-rs/pull/1759)).
+- **Isolated `libm` parity & CI guards:** Built a `publish = false` `#![no_std]` workspace test crate verifying `SO2F32`, `SO3`, and `SE3` `exp`/`log` parity against `std` golden outputs, plus CI `cargo tree` `std`-leak checks ([PR #1759](https://github.com/kornia/kornia-rs/pull/1759)).
 - **AArch64 SIMD performance:** Added an `aarch64` NEON fast path for `pyrdown_u8` via `wide` ([PR #1503](https://github.com/kornia/kornia-rs/pull/1503)).
 - **VLM crate migration:** Ported `kornia-vlm` to `hf-hub` 1.0 and wrapped upstream hub errors ([PR #1595](https://github.com/kornia/kornia-rs/pull/1595)).
 - **SemVer CI pipeline:** Built `cargo-semver-checks` CI checks to report public API breaks, flag removed publishable crates, and guard `workflow_dispatch` base-ref runs ([PR #1529](https://github.com/kornia/kornia-rs/pull/1529), [PR #1573](https://github.com/kornia/kornia-rs/pull/1573), [PR #1574](https://github.com/kornia/kornia-rs/pull/1574)).
@@ -63,7 +63,7 @@ I'm a Computer Science undergraduate focused on understanding and improving the 
 ![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=c9d1d9) ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9) ![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=c9d1d9)
 
 **AI Systems**  
-![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=c9d1d9) ![CUDA](https://img.shields.io/badge/CUDA-161b22?style=flat-square&logo=nvidia&logoColor=c9d1d9) ![Triton](https://img.shields.io/badge/Triton-161b22?style=flat-square) ![vLLM](https://img.shields.io/badge/vLLM-161b22?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=c9d1d9) ![CUDA](https://img.shields.io/badge/CUDA-161b22?style=flat-square&logo=nvidia&logoColor=c9d1d9) ![vLLM](https://img.shields.io/badge/vLLM-161b22?style=flat-square)
 
 **Infrastructure**  
 ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=c9d1d9) ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=c9d1d9) ![AWS](https://img.shields.io/badge/AWS-161b22?style=flat-square)
