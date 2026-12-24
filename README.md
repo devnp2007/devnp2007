@@ -72,7 +72,7 @@ My primary open-source focus has been on **Kornia (`kornia-rs`)** and **Apache A
 ### 📚 Learning
 
 - **Andrew Ng's Machine Learning Specialization** — Completed
-- **Andrew Ng's Deep Learning Specialization** — Nearing completion
+- **Andrew Ng's Deep Learning Specialization** — Completed
 - **AWS Cloud Practitioner Essentials** — Currently Ongoing
 
 ---
