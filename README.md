@@ -74,7 +74,7 @@ I'm a Computer Science undergraduate focused on understanding and improving the 
 
 - **[Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/B8311AHD68UR)** — DeepLearning.AI (Completed)
 - **[Machine Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/YAF7G0HM322V)** — DeepLearning.AI & Stanford Online (Completed)
-- **AWS Cloud Practitioner Essentials** — Ongoing
+
 
 ---
 
