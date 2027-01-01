@@ -22,6 +22,15 @@ I'm a Computer Science undergraduate focused on understanding and improving the 
 
 ---
 
+### 🔧 Currently Working On
+
+* **LLM & VLM Inference in Rust (`kornia/kornia-rs`)** — Implementing Qwen3.5 vision/model inference components ([PR #2155](https://github.com/kornia/kornia-rs/pull/2155)): `vision_ops`, `layer_norm`, activation math (`erfc`), and fallible/allocation-safe buffer paths.
+* **Core ML & Data Infrastructure** — Active open-source contributions across [`pytorch/pytorch`](https://github.com/pytorch/pytorch) ([PR #207357](https://github.com/pytorch/pytorch/pull/207357), [PR #196206](https://github.com/pytorch/pytorch/pull/196206)) and [`apache/airflow`](https://github.com/apache/airflow).
+* **From-Scratch ML/DL (`deep-ml`)** — Implementing core deep learning primitives and algorithms from first principles.
+* **Current Technical Focus** — LLM inference & serving internals, GPU performance (CUDA/Triton), ML compilers, and distributed AI systems.
+
+---
+
 ### 🔧 Open Source
 
 #### [kornia/kornia-rs](https://github.com/kornia/kornia-rs) — Rust · Computer Vision & Systems
