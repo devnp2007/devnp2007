@@ -25,7 +25,7 @@ I'm a Computer Science undergraduate focused on understanding and improving the 
 ### 🔧 Currently Working On
 
 * **End-to-End Qwen3.5-0.8B Inference in Rust ([`kornia/kornia-rs#1950`](https://github.com/kornia/kornia-rs/issues/1950))** — Building the Qwen3.5-0.8B stack inside `crates/kornia-vlm` from scratch (no Candle): streaming `safetensors` weight loading, tokenizer + tool-call parsing, Gated DeltaNet linear-attention & vision ops, quantization, multimodal public API, numerical parity testing, and `cuda-oxide` GPU kernels.
-* 
+  
 ---
 
 ### 🔧 Open Source
